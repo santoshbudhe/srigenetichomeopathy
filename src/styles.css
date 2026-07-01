@@ -1,0 +1,1593 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Poppins:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 767px) {
+  .trust-section.content-container {
+    padding-inline: 1rem;
+  }
+
+  .trust-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    width: 100%;
+    margin-inline: 0;
+    overflow: hidden;
+    padding: 0.72rem 0.55rem;
+  }
+
+  .trust-strip .scroll-card {
+    min-width: 0;
+    flex: none;
+    display: flex;
+    width: 100%;
+    min-height: 58px;
+    align-items: center;
+    justify-content: center;
+    gap: 0.28rem;
+    padding: 0 0.35rem;
+    text-align: center;
+    border-right: 1px solid rgba(74, 42, 132, 0.16);
+  }
+
+  .trust-strip .scroll-card:last-child {
+    border-right: 0;
+  }
+
+  .trust-strip .scroll-card svg {
+    width: 21px;
+    height: 21px;
+    flex: 0 0 auto;
+  }
+
+  .trust-strip .scroll-card p {
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+    font-size: 0.58rem;
+    line-height: 1.12;
+    overflow-wrap: anywhere;
+  }
+
+  .trust-strip .scroll-card strong {
+    font-size: 0.72rem;
+    line-height: 1;
+  }
+
+  .about-card-mobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 1rem;
+    border: 1px solid rgba(232, 226, 220, 0.8);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 1.4rem 1.2rem 1.5rem;
+    box-shadow: 0 10px 30px rgba(47, 27, 94, 0.08);
+    text-align: center;
+  }
+
+  .about-card-mobile-photo {
+    width: 132px;
+    height: 132px;
+    border-radius: 999px;
+    object-fit: cover;
+    border: 6px solid rgba(160, 140, 203, 0.18);
+    background: #f6f0fb;
+  }
+
+  .about-card-mobile-heading {
+    display: grid;
+    justify-items: center;
+    gap: 0.35rem;
+  }
+
+  .about-card-mobile-heading p {
+    margin: 0;
+    color: #2e7d32;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+
+  .about-card-mobile-heading h2 {
+    margin: 0;
+    max-width: 17rem;
+    color: #4a2a84;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.72rem;
+    font-weight: 700;
+    line-height: 1.08;
+  }
+
+  .about-card-mobile-heading span {
+    color: #2e7d32;
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
+  .about-card-mobile-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .about-card-mobile-stats span {
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    gap: 0.18rem;
+    min-width: 0;
+    color: #4a2a84;
+  }
+
+  .about-card-mobile-stats b {
+    color: #1f1f1f;
+    font-size: 0.95rem;
+    line-height: 1.1;
+  }
+
+  .about-card-mobile-stats small {
+    max-width: 7rem;
+    color: #333;
+    font-size: 0.72rem;
+    line-height: 1.18;
+  }
+
+  .about-card-mobile-summary {
+    width: 100%;
+    margin: 0;
+    color: #333;
+    font-size: 0.9rem;
+    line-height: 1.58;
+    text-align: left;
+  }
+
+  .about-card-mobile-button {
+    display: inline-flex;
+    width: 100%;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    border-radius: 10px;
+    background: #4a2a84;
+    color: #fff;
+    font-size: 0.88rem;
+    font-weight: 700;
+  }
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: #fff9f4;
+  font-family: Poppins, ui-sans-serif, system-ui, sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.brand-wordmark,
+.hero-doctor-name,
+.hero-tagline,
+.doctor-title {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.nav-link {
+  position: relative;
+  padding: 1.75rem 1.25rem;
+  border: 0;
+  background: transparent;
+  color: #1f1f1f;
+  font-size: 0.875rem;
+  font-weight: 600;
+  outline: none;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.15rem;
+  left: 1.25rem;
+  height: 2px;
+  transform: scaleX(0);
+  background: #557d32;
+  transition: transform 180ms ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible,
+.nav-link-active {
+  color: #4a2a84;
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after,
+.nav-link-active::after {
+  transform: scaleX(1);
+}
+
+.hero-experience-copy {
+  max-width: 270px;
+  font-family: Lato, ui-sans-serif, sans-serif;
+}
+
+.hero-tagline {
+  max-width: none;
+}
+
+.footer-brand p:first-child {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.hero-flourish {
+  width: 112px;
+  height: 14px;
+  margin-top: 0.45rem;
+  margin-left: 7.5rem;
+  color: #557d32;
+}
+
+.page-ornament,
+.modal-ornament {
+  position: relative;
+  overflow: hidden;
+  background: #fff9f4;
+}
+
+.page-ornament > *,
+.modal-ornament > * {
+  position: relative;
+  z-index: 1;
+}
+
+.site-footer {
+  position: relative;
+  z-index: 20;
+  isolation: isolate;
+}
+
+.hero-composition {
+  position: relative;
+}
+
+.section-shell {
+  width: 100%;
+  max-width: 1328px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 768px) {
+  .section-shell {
+    padding-inline: 2rem;
+  }
+}
+
+.section-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1.75rem, 3.4vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #4a2a84;
+}
+
+.scroll-row {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.scroll-row::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-card {
+  display: flex;
+  scroll-snap-align: start;
+}
+
+.stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #1f1f1f;
+}
+
+.stat-pill svg {
+  color: #4a2a84;
+}
+
+.stat-pill b {
+  display: block;
+  color: #1f1f1f;
+}
+
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 5;
+  height: 38px;
+  width: 38px;
+  transform: translateY(-50%);
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: white;
+  color: #4a2a84;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.social-button {
+  display: grid;
+  height: 52px;
+  width: 52px;
+  place-items: center;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #4a2a84;
+}
+
+.hero-section {
+  width: min(100%, 1328px);
+}
+
+.hero-picture {
+  height: 285px;
+  border: 0;
+  box-shadow: none;
+}
+
+.hero-picture img {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+@media (min-width: 768px) {
+  .hero-actions {
+    margin-top: 1rem;
+  }
+
+  .section-shell {
+    padding-block: 0.45rem;
+  }
+
+  .hero-picture {
+    height: 245px;
+  }
+
+  .trust-strip {
+    min-height: 64px;
+    padding: 0.65rem 1rem;
+  }
+
+  .trust-strip .scroll-card {
+    min-width: 0;
+    gap: 0.75rem;
+  }
+
+  .trust-strip .scroll-card svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .trust-strip .scroll-card p {
+    max-width: 122px;
+    font-size: 13px;
+    line-height: 1.12;
+  }
+
+  .about-card {
+    min-height: 140px;
+    grid-template-columns: 132px 1fr auto;
+    gap: 1.25rem;
+    padding: 1rem 1.25rem;
+  }
+
+  .about-card > img {
+    width: 112px;
+    height: 112px;
+  }
+
+  .about-card .section-title {
+    font-size: 30px;
+    line-height: 1.08;
+  }
+
+  .about-card .stat-pill {
+    gap: 0.55rem;
+    font-size: 14px;
+  }
+
+  .about-card .stat-pill svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .about-card p {
+    margin-top: 0.55rem;
+    max-width: 720px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .about-card .read-more-button {
+    min-height: 44px;
+    padding: 0.7rem 1.45rem;
+  }
+
+  #treatments .section-title,
+  #approach .section-title,
+  section[aria-labelledby="benefits-heading"] .section-title,
+  #reviews .section-title {
+    font-size: 34px;
+    line-height: 1.12;
+  }
+
+  #treatments .relative.mt-4,
+  #approach .approach-row,
+  section[aria-labelledby="benefits-heading"] .relative.mt-4,
+  #reviews .relative.mt-4 {
+    margin-top: 0.85rem;
+  }
+
+  .treatments-row {
+    gap: 0.85rem;
+  }
+
+  .treatment-card {
+    height: 190px;
+  }
+
+  .treatment-card > div:first-child {
+    height: 70px;
+  }
+
+  .treatment-card > span {
+    padding: 0.65rem 0.75rem;
+  }
+
+  .treatment-card > span > span:first-child {
+    min-height: 2rem;
+    font-size: 13px;
+  }
+
+  .treatment-card > span > span:nth-child(2) {
+    display: -webkit-box;
+    min-height: 2.55rem;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    font-size: 11px;
+    line-height: 1.2;
+  }
+
+  .treatment-card > span > span:nth-child(3) {
+    margin-top: 0.35rem;
+  }
+
+  .approach-row {
+    min-height: 165px;
+    padding: 1rem;
+  }
+
+  .approach-row .scroll-card > span:first-child {
+    width: 50px;
+    height: 50px;
+  }
+
+  .approach-row .scroll-card > span:nth-child(2) {
+    margin-bottom: 1.65rem;
+  }
+
+  .approach-row .scroll-card p {
+    max-width: 260px;
+    font-size: 13px;
+    line-height: 1.35;
+  }
+}
+
+.treatment-card {
+  flex: 0 0 155px;
+  min-width: 155px;
+  flex-direction: column;
+}
+
+.treatment-card > div:first-child {
+  height: 84px;
+}
+
+.treatment-card > div:first-child span {
+  height: 34px;
+  width: 34px;
+}
+
+.treatment-card > div:first-child svg {
+  width: 18px;
+  height: 18px;
+}
+
+.modal-canvas {
+  background: #fff9f4;
+}
+
+@media (max-width: 767px) {
+  .section-shell {
+    padding-inline: 1rem;
+  }
+
+  .scroll-row {
+    margin-inline: -1rem;
+    padding-inline: 1rem;
+  }
+
+  .hero-section {
+    position: relative;
+    min-height: 322px;
+    display: block;
+    padding-top: 101px;
+  }
+
+  .hero-picture {
+    position: absolute;
+    right: -0.65rem;
+    top: 22px;
+    width: min(45vw, 170px);
+    height: 164px;
+    border-radius: 0 0 20px 20px;
+  }
+
+  .hero-picture img {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .hero-copy {
+    max-width: 100%;
+  }
+
+  .hero-copy h1 {
+    max-width: 310px;
+    font-size: 1.78rem;
+  }
+
+  .hero-copy p:first-child {
+    max-width: 172px;
+    font-size: 0.92rem;
+    line-height: 1.18;
+  }
+
+  .hero-copy strong {
+    font-size: 3.25rem;
+  }
+
+  .hero-copy strong + span {
+    max-width: 78px;
+    font-size: 0.9rem;
+    line-height: 1.15;
+  }
+
+  .hero-copy > div:first-of-type {
+    gap: 0.35rem;
+    max-width: 150px;
+  }
+
+  .hero-copy button {
+    min-height: 37px;
+    padding: 0.55rem 0.78rem;
+    font-size: 0.75rem;
+  }
+
+  .hero-actions {
+    margin-top: 0.55rem;
+  }
+
+  .hero-copy button svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .about-card {
+    grid-template-columns: 96px 1fr;
+    gap: 0.75rem;
+    padding: 0.85rem;
+  }
+
+  .about-card img {
+    align-self: start;
+    margin-top: 0.25rem;
+    width: 92px;
+    height: 92px;
+  }
+
+  .about-card .section-title {
+    font-size: 1.28rem;
+    line-height: 1.15;
+  }
+
+  .about-card .stat-pill {
+    gap: 0.55rem;
+    font-size: 0.82rem;
+    line-height: 1.2;
+  }
+
+  .about-card .stat-pill svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .about-card p {
+    display: -webkit-box;
+    margin-top: 0.65rem;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+
+  .read-more-button {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 40px;
+    padding-block: 0.65rem;
+  }
+
+  .treatment-card {
+    flex-basis: 148px;
+    min-width: 148px;
+    flex-direction: column;
+  }
+
+  .trust-strip .scroll-card {
+    min-width: 0;
+    flex: 1 1 25%;
+    gap: 0.2rem;
+    padding-inline: 0.08rem;
+  }
+
+  .trust-strip {
+    gap: 0;
+    margin-inline: 0;
+    overflow-x: hidden;
+    padding-inline: 0.45rem;
+  }
+
+  .trust-strip .scroll-card svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .trust-strip .scroll-card p {
+    max-width: 58px;
+    font-size: 0.6rem;
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  .treatment-card > div:first-child {
+    height: 100px;
+  }
+
+  .treatment-card > span > span:nth-child(2) {
+    display: none;
+  }
+
+  .treatment-card > span {
+    padding: 0.7rem;
+  }
+
+  .treatment-card > span > span:first-child {
+    min-height: 2.15rem;
+  }
+
+  .approach-row .scroll-card {
+    min-width: 0;
+    flex: 1 1 33.333%;
+    padding-inline: 0.2rem;
+  }
+
+  .approach-row .scroll-card p {
+    max-width: 98px;
+    font-size: 0.62rem;
+    line-height: 1.18;
+  }
+
+  .approach-row {
+    gap: 0.35rem;
+    margin-inline: 0;
+    overflow: hidden;
+    padding: 0.85rem 0.65rem;
+  }
+
+  .approach-row .scroll-card h3 {
+    font-size: 0.95rem;
+  }
+
+  .approach-row .scroll-card > span:first-child {
+    width: 48px;
+    height: 48px;
+  }
+
+  .contact-strip {
+    gap: 0.75rem;
+    margin-inline: -1rem;
+    overflow-x: auto;
+    padding: 0.7rem 1rem;
+  }
+
+  .contact-strip .scroll-card {
+    min-width: 232px;
+    flex: 0 0 232px;
+    gap: 0.45rem;
+    padding: 0.35rem 0.45rem;
+  }
+
+  .contact-strip .scroll-card span:first-child {
+    width: 38px;
+    height: 38px;
+  }
+
+  .contact-strip .scroll-card svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .contact-strip h3 {
+    font-size: 0.72rem;
+    line-height: 1.1;
+  }
+
+  .contact-strip p {
+    font-size: 0.62rem;
+    line-height: 1.2;
+  }
+
+  .site-footer .site-footer-inner {
+    display: block;
+    padding-block: 1rem;
+  }
+
+  .site-footer .footer-brand {
+    gap: 0.8rem;
+  }
+
+  .site-footer img {
+    width: 56px;
+    height: 56px;
+  }
+
+  .site-footer .footer-brand p:first-of-type {
+    font-size: 1.32rem;
+    line-height: 1.08;
+  }
+
+  .site-footer .footer-brand p:last-of-type {
+    margin-top: 0.28rem;
+    font-size: 0.82rem;
+    line-height: 1.25;
+  }
+
+  .site-footer .footer-nav {
+    display: flex;
+    margin-top: 1rem;
+    justify-content: center;
+    gap: 0.65rem 1rem;
+    font-size: 0.86rem;
+    line-height: 1.2;
+  }
+
+  .site-footer .footer-social {
+    margin-top: 1rem;
+    gap: 0.8rem;
+  }
+
+  .social-button {
+    height: 34px;
+    width: 34px;
+  }
+
+  .social-button svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .site-footer > div:last-child {
+    padding-block: 0.7rem;
+    font-size: 0.76rem;
+    line-height: 1.3;
+  }
+}
+
+@media (min-width: 768px) {
+  .treatment-card {
+    flex-basis: 168px;
+    min-width: 168px;
+  }
+
+  .treatment-card > div:first-child {
+    height: 70px;
+  }
+}
+
+.page-ornament .trust-strip,
+.page-ornament .about-card,
+.page-ornament .contact-strip,
+.page-ornament .treatment-card,
+.page-ornament article.rounded-xl,
+.page-ornament article.rounded-soft {
+  border: 1px solid rgba(232, 226, 220, 0.8);
+  background-color: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 30px rgba(47, 27, 94, 0.08);
+  backdrop-filter: blur(2px);
+}
+
+@media (max-width: 1199px) {
+  header {
+    position: sticky;
+    top: 0;
+  }
+
+  header > div {
+    height: 72px;
+    padding-inline: 1rem;
+  }
+
+  header nav {
+    display: none;
+  }
+
+  .section-shell {
+    width: 100%;
+    padding-inline: 1rem;
+    padding-block: 0.6rem;
+  }
+
+  .scroll-row {
+    margin-inline: -1rem;
+    overflow-x: auto;
+    padding-inline: 1rem;
+  }
+
+  .hero-section {
+    display: flex;
+    width: 100%;
+    min-height: 0;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem 1rem 0.35rem;
+  }
+
+  .hero-picture {
+    position: static;
+    order: 1;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    border-radius: 0 0 20px 20px;
+  }
+
+  .hero-picture img {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .hero-copy {
+    order: 2;
+    max-width: none;
+  }
+
+  .hero-copy p:first-child {
+    max-width: none;
+    font-size: 1rem;
+    line-height: 1.2;
+  }
+
+  .hero-copy > div:first-of-type {
+    max-width: none;
+    gap: 0.6rem;
+  }
+
+  .hero-copy strong {
+    font-size: 3.6rem;
+  }
+
+  .hero-copy strong + span {
+    max-width: 9rem;
+    font-size: 1.05rem;
+    line-height: 1.12;
+  }
+
+  .hero-copy h1 {
+    max-width: 22rem;
+    font-size: 2rem;
+    line-height: 1.1;
+  }
+
+  .hero-actions {
+    margin-top: 0.85rem;
+    flex-wrap: nowrap;
+    gap: 0.65rem;
+  }
+
+  .hero-copy button {
+    min-height: 42px;
+    padding: 0.65rem 0.95rem;
+    font-size: 0.8rem;
+  }
+
+  .trust-strip {
+    gap: 0.75rem;
+    margin-inline: -1rem;
+    overflow-x: auto;
+    padding: 0.7rem 1rem;
+  }
+
+  .trust-strip .scroll-card {
+    min-width: 220px;
+    flex: 0 0 72%;
+    justify-content: flex-start;
+    gap: 0.65rem;
+    border-right: 0;
+  }
+
+  .trust-strip .scroll-card svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .trust-strip .scroll-card p {
+    max-width: 145px;
+    font-size: 0.8rem;
+    line-height: 1.12;
+    overflow-wrap: normal;
+  }
+
+  .about-card {
+    grid-template-columns: 96px 1fr;
+    gap: 0.8rem;
+    padding: 0.9rem;
+  }
+
+  .about-card > img,
+  .about-card img {
+    width: 92px;
+    height: 92px;
+  }
+
+  .about-card .section-title {
+    font-size: 1.28rem;
+    line-height: 1.15;
+  }
+
+  .about-card .stat-pill {
+    gap: 0.55rem;
+    font-size: 0.82rem;
+    line-height: 1.2;
+  }
+
+  .about-card .stat-pill svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .about-card p {
+    display: -webkit-box;
+    margin-top: 0.65rem;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+
+  .about-card .read-more-button,
+  .read-more-button {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 42px;
+  }
+
+  .treatments-row {
+    gap: 0.85rem;
+  }
+
+  .treatment-card {
+    height: auto;
+    min-width: clamp(240px, 76vw, 310px);
+    flex: 0 0 clamp(240px, 76vw, 310px);
+  }
+
+  .treatment-card > div:first-child {
+    height: 112px;
+  }
+
+  .treatment-card > span {
+    padding: 0.8rem;
+  }
+
+  .treatment-card > span > span:first-child {
+    min-height: 2.2rem;
+    font-size: 0.95rem;
+  }
+
+  .treatment-card > span > span:nth-child(2) {
+    display: -webkit-box;
+    min-height: 0;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    font-size: 0.82rem;
+    line-height: 1.25;
+  }
+
+  .approach-row {
+    gap: 0.85rem;
+    margin-inline: -1rem;
+    overflow-x: auto;
+    padding: 0.9rem 1rem;
+  }
+
+  .approach-row .scroll-card {
+    min-width: clamp(260px, 82vw, 340px);
+    flex: 0 0 clamp(260px, 82vw, 340px);
+    padding-inline: 0.25rem;
+  }
+
+  .approach-row .scroll-card p {
+    max-width: 260px;
+    font-size: 0.86rem;
+    line-height: 1.3;
+  }
+
+  section[aria-labelledby="benefits-heading"] .scroll-row,
+  #reviews .scroll-row {
+    gap: 0.85rem;
+  }
+
+  section[aria-labelledby="benefits-heading"] .scroll-card,
+  #reviews .scroll-card {
+    min-width: clamp(260px, 82vw, 340px);
+    flex: 0 0 clamp(260px, 82vw, 340px);
+  }
+
+  .contact-strip {
+    gap: 0.75rem;
+    margin-inline: -1rem;
+    overflow-x: auto;
+    padding: 0.7rem 1rem;
+  }
+
+  .contact-strip .scroll-card {
+    min-width: 240px;
+    flex: 0 0 240px;
+  }
+
+  .site-footer .site-footer-inner {
+    display: block;
+    padding-block: 1rem;
+  }
+
+  .site-footer .footer-nav {
+    display: flex;
+    margin-top: 1rem;
+    justify-content: center;
+    gap: 0.65rem 1rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hero-composition {
+    height: 620px;
+    min-height: 620px;
+    overflow: visible;
+    isolation: isolate;
+    background: #fff9f4;
+  }
+
+  .hero-composition header {
+    position: relative;
+    top: auto;
+    z-index: 6;
+    border-bottom-color: rgba(74, 42, 132, 0.08);
+    background: rgba(255, 249, 244, 0.96);
+    backdrop-filter: blur(6px);
+  }
+
+  .hero-composition header > div {
+    position: relative;
+    z-index: 8;
+    height: 96px;
+  }
+
+  .hero-composition .hero-section {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    min-height: 0;
+    padding: 0;
+  }
+
+  .hero-composition .hero-copy {
+    position: absolute;
+    top: 24%;
+    left: 6%;
+    z-index: 3;
+    width: 32%;
+    max-width: none;
+  }
+
+  .hero-composition .hero-copy p:first-child {
+    max-width: none;
+    font-size: 24px;
+  }
+
+  .hero-composition .hero-copy > div:first-of-type {
+    max-width: none;
+  }
+
+  .hero-composition .hero-copy strong {
+    font-size: 64px;
+  }
+
+  .hero-composition .hero-copy strong + span {
+    max-width: 270px;
+    font-size: 24px;
+    line-height: 1.08;
+  }
+
+  .hero-composition .hero-copy h1 {
+    max-width: none;
+    font-size: 32px;
+  }
+
+  .hero-experience-copy,
+  .hero-tagline {
+    white-space: nowrap;
+  }
+
+  .hero-composition .hero-actions button {
+    font-family: Lato, ui-sans-serif, sans-serif;
+    font-weight: 700;
+  }
+
+  .hero-composition .hero-picture {
+    position: absolute;
+    top: 1%;
+    right: 0;
+    left: auto;
+    z-index: 2;
+    width: 60%;
+    height: auto;
+    aspect-ratio: 1536 / 1024;
+    overflow: visible;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    -webkit-mask-image: radial-gradient(ellipse 50% 50% at center, #000 68%, rgba(0, 0, 0, 0.84) 78%, rgba(0, 0, 0, 0.38) 90%, transparent 100%);
+    mask-image: radial-gradient(ellipse 50% 50% at center, #000 68%, rgba(0, 0, 0, 0.84) 78%, rgba(0, 0, 0, 0.38) 90%, transparent 100%);
+    opacity: 1;
+  }
+
+  .hero-composition .hero-picture img {
+    position: relative;
+    z-index: 1;
+    object-fit: contain;
+    object-position: center;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .hero-composition .trust-section {
+    position: absolute;
+    top: auto;
+    bottom: -36px;
+    right: 8%;
+    left: 8%;
+    z-index: 4;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .hero-composition .trust-strip {
+    min-height: 76px;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 12px 32px rgba(47, 27, 94, 0.12);
+    backdrop-filter: blur(4px);
+  }
+
+  .hero-composition .trust-strip .scroll-card {
+    min-width: 0;
+    gap: 0.75rem;
+  }
+
+  .hero-composition .trust-strip .scroll-card p {
+    max-width: 145px;
+    font-size: 13px;
+    line-height: 1.15;
+  }
+
+  .hero-composition + main {
+    margin-top: 40px;
+  }
+
+  #meet-dr-rao {
+    padding-top: 0;
+  }
+
+  .about-card {
+    min-height: 126px;
+    grid-template-columns: 1fr auto;
+    padding: 0.9rem 1.5rem;
+  }
+
+  .about-card .section-title {
+    font-size: 30px;
+  }
+
+  .treatment-card {
+    height: 230px;
+  }
+
+  .treatment-card > div:first-child {
+    height: 108px;
+  }
+
+  .treatments-stage > .carousel-arrow:first-child {
+    left: -1.25rem;
+  }
+
+  .treatments-stage > .carousel-arrow:last-of-type {
+    right: -1.25rem;
+  }
+
+  .approach-row {
+    min-height: 148px;
+    gap: 3rem;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+
+  .approach-row article {
+    padding-inline: 1rem;
+  }
+}
+
+/* Locked responsive content system. */
+:root {
+  --content-max: 1328px;
+  --content-gutter: 16px;
+}
+
+.content-container,
+.section-shell {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding-inline: var(--content-gutter);
+}
+
+.content-container > *,
+.section-shell > * {
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --content-gutter: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --content-gutter: 32px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hero-composition .hero-section {
+    inset: 0 auto 0 50%;
+    width: 100%;
+    max-width: var(--content-max);
+    padding-inline: var(--content-gutter);
+    transform: translateX(-50%);
+  }
+
+  .hero-composition .hero-copy {
+    left: var(--content-gutter);
+  }
+
+  .hero-composition .trust-section {
+    right: auto;
+    left: 50%;
+    width: 100%;
+    max-width: var(--content-max);
+    padding-inline: var(--content-gutter);
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 1199px) {
+  .hero-section.content-container,
+  .trust-section.content-container {
+    padding-inline: var(--content-gutter);
+  }
+
+  .section-shell .scroll-row {
+    margin-inline: calc(var(--content-gutter) * -1);
+    padding-inline: var(--content-gutter);
+  }
+
+  .about-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Simplified 390px mobile source of truth. */
+@media (max-width: 767px) {
+  .hero-composition {
+    overflow: hidden;
+    background: #fff9f4;
+  }
+
+  .hero-section.content-container {
+    position: relative;
+    display: block;
+    min-height: 270px;
+    padding: 1rem;
+  }
+
+  .hero-picture {
+    position: absolute;
+    top: 0;
+    right: -1rem;
+    z-index: 1;
+    width: 55%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 0;
+  }
+
+  .hero-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .hero-copy {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: none;
+    padding-top: 0.35rem;
+  }
+
+  .hero-copy p:first-child {
+    max-width: 215px;
+    font-size: 0.82rem;
+  }
+
+  .hero-copy > div:first-of-type {
+    max-width: 220px;
+  }
+
+  .hero-copy strong {
+    font-size: 3.35rem;
+  }
+
+  .hero-copy strong + span {
+    max-width: 108px;
+    font-size: 0.82rem;
+  }
+
+  .hero-copy h1 {
+    max-width: 245px;
+    margin-top: 0.8rem;
+    font-size: 1.65rem;
+  }
+
+  .hero-flourish {
+    margin-left: 2.5rem;
+  }
+
+  .hero-actions {
+    width: 100%;
+    margin-top: 0.85rem;
+    gap: 0.55rem;
+  }
+
+  .hero-copy button {
+    min-height: 40px;
+    padding: 0.6rem 0.8rem;
+    font-size: 0.72rem;
+  }
+
+  .trust-section.content-container {
+    padding-inline: 1rem;
+  }
+
+  .trust-strip {
+    gap: 0;
+    margin-inline: 0;
+    overflow: hidden;
+    padding: 0.65rem 0.2rem;
+  }
+
+  .trust-strip .scroll-card {
+    min-width: 0;
+    flex: 1 1 25%;
+    justify-content: center;
+    gap: 0.2rem;
+    padding-inline: 0.15rem;
+    border-right: 1px solid rgba(74, 42, 132, 0.14);
+  }
+
+  .trust-strip .scroll-card:last-child {
+    border-right: 0;
+  }
+
+  .trust-strip .scroll-card svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .trust-strip .scroll-card p {
+    max-width: 58px;
+    font-size: 0.56rem;
+    line-height: 1.12;
+    overflow-wrap: normal;
+  }
+
+  .about-card {
+    gap: 0.85rem;
+    padding: 1rem;
+  }
+
+  .about-card .section-title {
+    font-size: 1.35rem;
+  }
+
+  .about-card h2 + div {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .about-card .stat-pill {
+    align-items: flex-start;
+    font-size: 0.76rem;
+  }
+
+  .about-card p {
+    display: block;
+    overflow: visible;
+    font-size: 0.8rem;
+    -webkit-line-clamp: initial;
+  }
+
+  .treatment-card {
+    min-width: min(300px, calc(100vw - 58px));
+    flex: 0 0 min(300px, calc(100vw - 58px));
+  }
+
+  .treatment-card > div:first-child {
+    height: 150px;
+    aspect-ratio: auto;
+  }
+
+  .treatment-card > div:first-child img {
+    object-position: center 28%;
+  }
+
+  section[aria-labelledby="benefits-heading"] .scroll-card {
+    min-width: min(300px, calc(100vw - 58px));
+    flex: 0 0 min(300px, calc(100vw - 58px));
+  }
+
+  #reviews .scroll-card {
+    min-width: calc(100vw - 32px);
+    flex: 0 0 calc(100vw - 32px);
+  }
+
+  .approach-row {
+    gap: 0.25rem;
+    padding: 0.75rem 0;
+  }
+
+  .approach-row article {
+    padding-inline: 0.15rem;
+  }
+
+  .approach-row article p {
+    font-size: 0.64rem;
+    line-height: 1.3;
+  }
+}
+
+/* Mobile-only presentation lock. Desktop rules above remain unchanged. */
+@media (max-width: 767px) {
+  .trust-section.content-container {
+    padding-inline: 1rem;
+  }
+
+  .trust-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    width: 100%;
+    margin-inline: 0;
+    overflow: hidden;
+    padding: 0.72rem 0.55rem;
+  }
+
+  .trust-strip .scroll-card {
+    display: flex;
+    flex: none;
+    min-width: 0;
+    width: 100%;
+    min-height: 58px;
+    align-items: center;
+    justify-content: center;
+    gap: 0.28rem;
+    padding: 0 0.35rem;
+    border-right: 1px solid rgba(74, 42, 132, 0.16);
+    text-align: center;
+  }
+
+  .trust-strip .scroll-card:last-child {
+    border-right: 0;
+  }
+
+  .trust-strip .scroll-card svg {
+    width: 21px;
+    height: 21px;
+    flex: 0 0 auto;
+  }
+
+  .trust-strip .scroll-card p {
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+    font-size: 0.58rem;
+    line-height: 1.12;
+    overflow-wrap: anywhere;
+  }
+
+  .trust-strip .scroll-card strong {
+    font-size: 0.72rem;
+    line-height: 1;
+  }
+}

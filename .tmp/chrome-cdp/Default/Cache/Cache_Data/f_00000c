@@ -1,0 +1,198 @@
+import {
+  Baby,
+  Brain,
+  CircleUserRound,
+  Clock,
+  Flower2,
+  GraduationCap,
+  HeartHandshake,
+  Leaf,
+  MapPin,
+  MonitorCheck,
+  Phone,
+  ShieldPlus,
+  Sparkles,
+  Stethoscope,
+  UsersRound,
+  Waves
+} from "/node_modules/.vite/deps/lucide-react.js?v=1e522c67";
+export const assets = {
+  logo: "/assets/logo-banyan-transparent.png",
+  heroDesktop: "/assets/hero-banyan-desktop.png",
+  heroMobile: "/assets/hero-banyan-mobile.png",
+  doctor: "/assets/doctor-placeholder.png"
+};
+export const siteSettings = {
+  businessName: "Sri Genetic Homeopathy",
+  tagline: "Strengthening Health Naturally",
+  footerPhilosophy: "Supporting Wellness. Inspiring Confidence.",
+  phoneNumber: "TBD",
+  whatsappNumber: "TBD",
+  email: "TBD",
+  address: "Near Chaitanya School, MG Road",
+  city: "TBD",
+  googleMapLink: "TBD",
+  daysOpen: "TBD",
+  timings: {
+    morning: "11:00 AM - 3:00 PM",
+    evening: "7:00 PM - 10:00 PM"
+  }
+};
+export const navigation = [
+  { id: "home", label: "Home", target: "home" },
+  { id: "doctor", label: "Meet Dr. Rao", target: "meet-dr-rao" },
+  { id: "treatments", label: "Treatments", target: "treatments" },
+  { id: "approach", label: "Our Approach", target: "approach" },
+  { id: "reviews", label: "Reviews", target: "reviews" },
+  { id: "contact", label: "Contact", target: "contact" }
+];
+export const doctor = {
+  name: "Dr. Y. R. Mallikarjun Rao",
+  qualification: "BHMS",
+  experience: "25+",
+  patientsSupported: "50000+",
+  image: assets.doctor,
+  summary: "Dr. Y. R. Mallikarjun Rao has been practicing homeopathy for more than 25 years and has supported thousands of patients through a positive, patient-focused approach.",
+  biography: "TBD",
+  philosophy: "Understanding each patient as a whole person and supporting long-term wellbeing through personalized homeopathic care."
+};
+export const trustItems = [
+  { label: "BHMS Qualified Practitioner", icon: GraduationCap },
+  { label: "Online Consultation Available", icon: MonitorCheck },
+  { label: "Family Healthcare", icon: UsersRound },
+  { label: "Positive Treatment Approach", icon: HeartHandshake }
+];
+export const treatmentCategories = [
+  {
+    id: "children-health",
+    title: "Children's Health",
+    shortDescription: "Growth, immunity, behaviour, concentration and development support.",
+    image: "/assets/treatment-children-health.png",
+    icon: Baby,
+    accentColor: "green",
+    services: ["Improve Immunity", "Growth & Development Support", "Teenage Issues", "Emotional Wellbeing Support"],
+    modal: {
+      title: "Children's Health",
+      subtitle: "Gentle care for growing children and developing teens.",
+      heroImage: "/assets/treatment-children-health.png",
+      conditions: ["Improve Immunity", "Growth & Development Support", "Teenage Issues", "Emotional Wellbeing Support"],
+      approach: ["Listen to family concerns", "Understand growth, routine and temperament", "Support long-term wellness"],
+      benefits: ["Individual attention", "Family-focused care", "Positive treatment approach", "Development support"],
+      whatsappMessage: "Hello Doctor, I want to ask about Children's Health consultation."
+    }
+  },
+  {
+    id: "womens-hormonal-health",
+    title: "Women's & Hormonal Health",
+    shortDescription: "Hormonal balance, menstrual concerns, PCOS, pregnancy support and wellness.",
+    image: "/assets/treatment-womens-hormonal-health.png",
+    icon: Flower2,
+    accentColor: "purple",
+    services: ["Hormonal Problems", "Pregnancy Related Support", "Constitutional Therapy", "Wellness Support"],
+    modal: {
+      title: "Women's & Hormonal Health",
+      subtitle: "Balanced hormones. Better health. Happier you.",
+      heroImage: "/assets/treatment-womens-hormonal-health.png",
+      conditions: ["Hormonal Problems", "Pregnancy Related Support", "Constitutional Therapy", "Wellness Support"],
+      approach: ["Understand symptoms and history", "Review lifestyle and emotional factors", "Recommend supportive homeopathic care"],
+      benefits: ["Individual attention", "Positive treatment approach", "Long-term wellness focus", "Gentle and natural care"],
+      whatsappMessage: "Hello Doctor, I want to ask about Women's & Hormonal Health consultation."
+    }
+  },
+  {
+    id: "autoimmune-support",
+    title: "Autoimmune Support",
+    shortDescription: "Support for chronic and autoimmune conditions naturally.",
+    image: "/assets/treatment-autoimmune-support.png",
+    icon: ShieldPlus,
+    accentColor: "green",
+    services: ["Autoimmune Disease Support", "Constitutional Therapy", "Long-Term Wellness Support"],
+    modal: {
+      title: "Autoimmune Support",
+      subtitle: "Constitutional support for chronic wellness concerns.",
+      heroImage: "/assets/treatment-autoimmune-support.png",
+      conditions: ["Autoimmune Disease Support", "Constitutional Therapy", "Long-Term Wellness Support"],
+      approach: ["Review health history", "Understand the whole person", "Support resilience and balance"],
+      benefits: ["Root-cause orientation", "Long-term support", "Whole-person care", "Encouraging follow-up"],
+      whatsappMessage: "Hello Doctor, I want to ask about Autoimmune Support consultation."
+    }
+  },
+  {
+    id: "mental-emotional-wellbeing",
+    title: "Mental & Emotional Wellbeing",
+    shortDescription: "Stress, anxiety, depression, mood changes and emotional balance.",
+    image: "/assets/treatment-mental-emotional-wellbeing.png",
+    icon: Brain,
+    accentColor: "purple",
+    services: ["Mood Support", "Emotional Wellbeing", "Teenage Emotional Issues", "Positive Treatment Approach"],
+    modal: {
+      title: "Mental & Emotional Wellbeing",
+      subtitle: "Supportive care for emotional balance and confidence.",
+      heroImage: "/assets/treatment-mental-emotional-wellbeing.png",
+      conditions: ["Mood Support", "Emotional Wellbeing", "Teenage Emotional Issues", "Positive Treatment Approach"],
+      approach: ["Listen with care", "Understand triggers and patterns", "Support emotional wellbeing"],
+      benefits: ["Compassionate consultation", "Positive outlook", "Personalized support", "Lifestyle-aware care"],
+      whatsappMessage: "Hello Doctor, I want to ask about Mental & Emotional Wellbeing consultation."
+    }
+  },
+  {
+    id: "skin-health",
+    title: "Skin Health",
+    shortDescription: "Psoriasis, eczema, acne, allergies and other skin concerns.",
+    image: "/assets/treatment-skin-health.png",
+    icon: Sparkles,
+    accentColor: "green",
+    services: ["Psoriasis", "Skin Problems", "Non-Healing Ulcers"],
+    modal: {
+      title: "Skin Health",
+      subtitle: "Care for recurring skin concerns and long-term comfort.",
+      heroImage: "/assets/treatment-skin-health.png",
+      conditions: ["Psoriasis", "Skin Problems", "Non-Healing Ulcers"],
+      approach: ["Review visible symptoms", "Understand diet, stress and routines", "Support healthier skin over time"],
+      benefits: ["Focused skin support", "Constitutional care", "Gentle approach", "Long-term wellness focus"],
+      whatsappMessage: "Hello Doctor, I want to ask about Skin Health consultation."
+    }
+  },
+  {
+    id: "diabetes-neuropathy",
+    title: "Diabetes & Neuropathy Support",
+    shortDescription: "Diabetes management, neuropathy and complication support.",
+    image: "/assets/treatment-diabetes-neuropathy.jpg",
+    icon: Waves,
+    accentColor: "purple",
+    services: ["Diabetic Neuropathy", "Diabetic Complications", "Non-Healing Ulcers"],
+    modal: {
+      title: "Diabetes & Neuropathy Support",
+      subtitle: "Support for diabetic complications and nerve-related concerns.",
+      heroImage: "/assets/treatment-diabetes-neuropathy.jpg",
+      conditions: ["Diabetic Neuropathy", "Diabetic Complications", "Non-Healing Ulcers"],
+      approach: ["Understand medical history", "Review symptoms and complications", "Support ongoing care"],
+      benefits: ["Patient-focused support", "Long-term monitoring", "Gentle care", "Wellness encouragement"],
+      whatsappMessage: "Hello Doctor, I want to ask about Diabetes & Neuropathy Support consultation."
+    }
+  }
+];
+export const approachSteps = [
+  { title: "Listen", text: "We listen carefully to understand your symptoms, concerns, lifestyle and medical history.", icon: Leaf },
+  { title: "Understand", text: "We look beyond symptoms to understand the whole person - physical, emotional and lifestyle factors.", icon: CircleUserRound },
+  { title: "Support", text: "We support long-term wellbeing by strengthening health naturally and inspiring confidence.", icon: HeartHandshake }
+];
+export const clinicBenefits = [
+  { title: "Positive Treatment Approach", text: "Every patient deserves encouragement and a positive outlook towards better health.", icon: HeartHandshake },
+  { title: "Individual Attention", text: "Every consultation begins with listening and understanding your unique concerns.", icon: CircleUserRound },
+  { title: "Online & In-Clinic Consultations", text: "Flexible and convenient access to care wherever you are.", icon: MonitorCheck },
+  { title: "Focus on Long-Term Wellbeing", text: "Supporting overall health, resilience and confidence for a better tomorrow.", icon: Flower2 }
+];
+export const testimonials = {
+  status: "TBD",
+  emptyMessage: "Testimonials Coming Soon"
+};
+export const contactCards = [
+  { title: "Visit Our Clinic", text: `${siteSettings.address}, ${siteSettings.city}`, icon: MapPin },
+  { title: "Consultation Hours", text: `${siteSettings.timings.morning}
+${siteSettings.timings.evening}`, icon: Clock },
+  { title: "Get in Touch", text: "Contact Information Coming Soon", icon: Phone },
+  { title: "Consultation Options", text: "In-Clinic Consultation\nOnline Consultation", icon: Stethoscope }
+];
+
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbInNpdGVEYXRhLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7XG4gIEJhYnksXG4gIEJyYWluLFxuICBDaXJjbGVVc2VyUm91bmQsXG4gIENsb2NrLFxuICBGbG93ZXIyLFxuICBHcmFkdWF0aW9uQ2FwLFxuICBIZWFydEhhbmRzaGFrZSxcbiAgSG9zcGl0YWwsXG4gIExlYWYsXG4gIE1hcFBpbixcbiAgTW9uaXRvckNoZWNrLFxuICBQaG9uZSxcbiAgU2hpZWxkUGx1cyxcbiAgU3BhcmtsZXMsXG4gIFN0ZXRob3Njb3BlLFxuICBVc2Vyc1JvdW5kLFxuICBXYXZlcyxcbn0gZnJvbSBcImx1Y2lkZS1yZWFjdFwiO1xuaW1wb3J0IHR5cGUgeyBMdWNpZGVJY29uIH0gZnJvbSBcImx1Y2lkZS1yZWFjdFwiO1xuXG5leHBvcnQgdHlwZSBUcmVhdG1lbnRDYXRlZ29yeSA9IHtcbiAgaWQ6IHN0cmluZztcbiAgdGl0bGU6IHN0cmluZztcbiAgc2hvcnREZXNjcmlwdGlvbjogc3RyaW5nO1xuICBpbWFnZTogc3RyaW5nO1xuICBpY29uOiBMdWNpZGVJY29uO1xuICBhY2NlbnRDb2xvcjogXCJwdXJwbGVcIiB8IFwiZ3JlZW5cIjtcbiAgc2VydmljZXM6IHN0cmluZ1tdO1xuICBtb2RhbDoge1xuICAgIHRpdGxlOiBzdHJpbmc7XG4gICAgc3VidGl0bGU6IHN0cmluZztcbiAgICBoZXJvSW1hZ2U6IHN0cmluZztcbiAgICBjb25kaXRpb25zOiBzdHJpbmdbXTtcbiAgICBhcHByb2FjaDogc3RyaW5nW107XG4gICAgYmVuZWZpdHM6IHN0cmluZ1tdO1xuICAgIHdoYXRzYXBwTWVzc2FnZTogc3RyaW5nO1xuICB9O1xufTtcblxuZXhwb3J0IGNvbnN0IGFzc2V0cyA9IHtcbiAgbG9nbzogXCIvYXNzZXRzL2xvZ28tYmFueWFuLXRyYW5zcGFyZW50LnBuZ1wiLFxuICBoZXJvRGVza3RvcDogXCIvYXNzZXRzL2hlcm8tYmFueWFuLWRlc2t0b3AucG5nXCIsXG4gIGhlcm9Nb2JpbGU6IFwiL2Fzc2V0cy9oZXJvLWJhbnlhbi1tb2JpbGUucG5nXCIsXG4gIGRvY3RvcjogXCIvYXNzZXRzL2RvY3Rvci1wbGFjZWhvbGRlci5wbmdcIixcbn07XG5cbmV4cG9ydCBjb25zdCBzaXRlU2V0dGluZ3MgPSB7XG4gIGJ1c2luZXNzTmFtZTogXCJTcmkgR2VuZXRpYyBIb21lb3BhdGh5XCIsXG4gIHRhZ2xpbmU6IFwiU3RyZW5ndGhlbmluZyBIZWFsdGggTmF0dXJhbGx5XCIsXG4gIGZvb3RlclBoaWxvc29waHk6IFwiU3VwcG9ydGluZyBXZWxsbmVzcy4gSW5zcGlyaW5nIENvbmZpZGVuY2UuXCIsXG4gIHBob25lTnVtYmVyOiBcIlRCRFwiLFxuICB3aGF0c2FwcE51bWJlcjogXCJUQkRcIixcbiAgZW1haWw6IFwiVEJEXCIsXG4gIGFkZHJlc3M6IFwiTmVhciBDaGFpdGFueWEgU2Nob29sLCBNRyBSb2FkXCIsXG4gIGNpdHk6IFwiVEJEXCIsXG4gIGdvb2dsZU1hcExpbms6IFwiVEJEXCIsXG4gIGRheXNPcGVuOiBcIlRCRFwiLFxuICB0aW1pbmdzOiB7XG4gICAgbW9ybmluZzogXCIxMTowMCBBTSAtIDM6MDAgUE1cIixcbiAgICBldmVuaW5nOiBcIjc6MDAgUE0gLSAxMDowMCBQTVwiLFxuICB9LFxufTtcblxuZXhwb3J0IGNvbnN0IG5hdmlnYXRpb24gPSBbXG4gIHsgaWQ6IFwiaG9tZVwiLCBsYWJlbDogXCJIb21lXCIsIHRhcmdldDogXCJob21lXCIgfSxcbiAgeyBpZDogXCJkb2N0b3JcIiwgbGFiZWw6IFwiTWVldCBEci4gUmFvXCIsIHRhcmdldDogXCJtZWV0LWRyLXJhb1wiIH0sXG4gIHsgaWQ6IFwidHJlYXRtZW50c1wiLCBsYWJlbDogXCJUcmVhdG1lbnRzXCIsIHRhcmdldDogXCJ0cmVhdG1lbnRzXCIgfSxcbiAgeyBpZDogXCJhcHByb2FjaFwiLCBsYWJlbDogXCJPdXIgQXBwcm9hY2hcIiwgdGFyZ2V0OiBcImFwcHJvYWNoXCIgfSxcbiAgeyBpZDogXCJyZXZpZXdzXCIsIGxhYmVsOiBcIlJldmlld3NcIiwgdGFyZ2V0OiBcInJldmlld3NcIiB9LFxuICB7IGlkOiBcImNvbnRhY3RcIiwgbGFiZWw6IFwiQ29udGFjdFwiLCB0YXJnZXQ6IFwiY29udGFjdFwiIH0sXG5dO1xuXG5leHBvcnQgY29uc3QgZG9jdG9yID0ge1xuICBuYW1lOiBcIkRyLiBZLiBSLiBNYWxsaWthcmp1biBSYW9cIixcbiAgcXVhbGlmaWNhdGlvbjogXCJCSE1TXCIsXG4gIGV4cGVyaWVuY2U6IFwiMjUrXCIsXG4gIHBhdGllbnRzU3VwcG9ydGVkOiBcIjUwMDAwK1wiLFxuICBpbWFnZTogYXNzZXRzLmRvY3RvcixcbiAgc3VtbWFyeTpcbiAgICBcIkRyLiBZLiBSLiBNYWxsaWthcmp1biBSYW8gaGFzIGJlZW4gcHJhY3RpY2luZyBob21lb3BhdGh5IGZvciBtb3JlIHRoYW4gMjUgeWVhcnMgYW5kIGhhcyBzdXBwb3J0ZWQgdGhvdXNhbmRzIG9mIHBhdGllbnRzIHRocm91Z2ggYSBwb3NpdGl2ZSwgcGF0aWVudC1mb2N1c2VkIGFwcHJvYWNoLlwiLFxuICBiaW9ncmFwaHk6IFwiVEJEXCIsXG4gIHBoaWxvc29waHk6XG4gICAgXCJVbmRlcnN0YW5kaW5nIGVhY2ggcGF0aWVudCBhcyBhIHdob2xlIHBlcnNvbiBhbmQgc3VwcG9ydGluZyBsb25nLXRlcm0gd2VsbGJlaW5nIHRocm91Z2ggcGVyc29uYWxpemVkIGhvbWVvcGF0aGljIGNhcmUuXCIsXG59O1xuXG5leHBvcnQgY29uc3QgdHJ1c3RJdGVtcyA9IFtcbiAgeyBsYWJlbDogXCJCSE1TIFF1YWxpZmllZCBQcmFjdGl0aW9uZXJcIiwgaWNvbjogR3JhZHVhdGlvbkNhcCB9LFxuICB7IGxhYmVsOiBcIk9ubGluZSBDb25zdWx0YXRpb24gQXZhaWxhYmxlXCIsIGljb246IE1vbml0b3JDaGVjayB9LFxuICB7IGxhYmVsOiBcIkZhbWlseSBIZWFsdGhjYXJlXCIsIGljb246IFVzZXJzUm91bmQgfSxcbiAgeyBsYWJlbDogXCJQb3NpdGl2ZSBUcmVhdG1lbnQgQXBwcm9hY2hcIiwgaWNvbjogSGVhcnRIYW5kc2hha2UgfSxcbl07XG5cbmV4cG9ydCBjb25zdCB0cmVhdG1lbnRDYXRlZ29yaWVzOiBUcmVhdG1lbnRDYXRlZ29yeVtdID0gW1xuICB7XG4gICAgaWQ6IFwiY2hpbGRyZW4taGVhbHRoXCIsXG4gICAgdGl0bGU6IFwiQ2hpbGRyZW4ncyBIZWFsdGhcIixcbiAgICBzaG9ydERlc2NyaXB0aW9uOiBcIkdyb3d0aCwgaW1tdW5pdHksIGJlaGF2aW91ciwgY29uY2VudHJhdGlvbiBhbmQgZGV2ZWxvcG1lbnQgc3VwcG9ydC5cIixcbiAgICBpbWFnZTogXCIvYXNzZXRzL3RyZWF0bWVudC1jaGlsZHJlbi1oZWFsdGgucG5nXCIsXG4gICAgaWNvbjogQmFieSxcbiAgICBhY2NlbnRDb2xvcjogXCJncmVlblwiLFxuICAgIHNlcnZpY2VzOiBbXCJJbXByb3ZlIEltbXVuaXR5XCIsIFwiR3Jvd3RoICYgRGV2ZWxvcG1lbnQgU3VwcG9ydFwiLCBcIlRlZW5hZ2UgSXNzdWVzXCIsIFwiRW1vdGlvbmFsIFdlbGxiZWluZyBTdXBwb3J0XCJdLFxuICAgIG1vZGFsOiB7XG4gICAgICB0aXRsZTogXCJDaGlsZHJlbidzIEhlYWx0aFwiLFxuICAgICAgc3VidGl0bGU6IFwiR2VudGxlIGNhcmUgZm9yIGdyb3dpbmcgY2hpbGRyZW4gYW5kIGRldmVsb3BpbmcgdGVlbnMuXCIsXG4gICAgICBoZXJvSW1hZ2U6IFwiL2Fzc2V0cy90cmVhdG1lbnQtY2hpbGRyZW4taGVhbHRoLnBuZ1wiLFxuICAgICAgY29uZGl0aW9uczogW1wiSW1wcm92ZSBJbW11bml0eVwiLCBcIkdyb3d0aCAmIERldmVsb3BtZW50IFN1cHBvcnRcIiwgXCJUZWVuYWdlIElzc3Vlc1wiLCBcIkVtb3Rpb25hbCBXZWxsYmVpbmcgU3VwcG9ydFwiXSxcbiAgICAgIGFwcHJvYWNoOiBbXCJMaXN0ZW4gdG8gZmFtaWx5IGNvbmNlcm5zXCIsIFwiVW5kZXJzdGFuZCBncm93dGgsIHJvdXRpbmUgYW5kIHRlbXBlcmFtZW50XCIsIFwiU3VwcG9ydCBsb25nLXRlcm0gd2VsbG5lc3NcIl0sXG4gICAgICBiZW5lZml0czogW1wiSW5kaXZpZHVhbCBhdHRlbnRpb25cIiwgXCJGYW1pbHktZm9jdXNlZCBjYXJlXCIsIFwiUG9zaXRpdmUgdHJlYXRtZW50IGFwcHJvYWNoXCIsIFwiRGV2ZWxvcG1lbnQgc3VwcG9ydFwiXSxcbiAgICAgIHdoYXRzYXBwTWVzc2FnZTogXCJIZWxsbyBEb2N0b3IsIEkgd2FudCB0byBhc2sgYWJvdXQgQ2hpbGRyZW4ncyBIZWFsdGggY29uc3VsdGF0aW9uLlwiLFxuICAgIH0sXG4gIH0sXG4gIHtcbiAgICBpZDogXCJ3b21lbnMtaG9ybW9uYWwtaGVhbHRoXCIsXG4gICAgdGl0bGU6IFwiV29tZW4ncyAmIEhvcm1vbmFsIEhlYWx0aFwiLFxuICAgIHNob3J0RGVzY3JpcHRpb246IFwiSG9ybW9uYWwgYmFsYW5jZSwgbWVuc3RydWFsIGNvbmNlcm5zLCBQQ09TLCBwcmVnbmFuY3kgc3VwcG9ydCBhbmQgd2VsbG5lc3MuXCIsXG4gICAgaW1hZ2U6IFwiL2Fzc2V0cy90cmVhdG1lbnQtd29tZW5zLWhvcm1vbmFsLWhlYWx0aC5wbmdcIixcbiAgICBpY29uOiBGbG93ZXIyLFxuICAgIGFjY2VudENvbG9yOiBcInB1cnBsZVwiLFxuICAgIHNlcnZpY2VzOiBbXCJIb3Jtb25hbCBQcm9ibGVtc1wiLCBcIlByZWduYW5jeSBSZWxhdGVkIFN1cHBvcnRcIiwgXCJDb25zdGl0dXRpb25hbCBUaGVyYXB5XCIsIFwiV2VsbG5lc3MgU3VwcG9ydFwiXSxcbiAgICBtb2RhbDoge1xuICAgICAgdGl0bGU6IFwiV29tZW4ncyAmIEhvcm1vbmFsIEhlYWx0aFwiLFxuICAgICAgc3VidGl0bGU6IFwiQmFsYW5jZWQgaG9ybW9uZXMuIEJldHRlciBoZWFsdGguIEhhcHBpZXIgeW91LlwiLFxuICAgICAgaGVyb0ltYWdlOiBcIi9hc3NldHMvdHJlYXRtZW50LXdvbWVucy1ob3Jtb25hbC1oZWFsdGgucG5nXCIsXG4gICAgICBjb25kaXRpb25zOiBbXCJIb3Jtb25hbCBQcm9ibGVtc1wiLCBcIlByZWduYW5jeSBSZWxhdGVkIFN1cHBvcnRcIiwgXCJDb25zdGl0dXRpb25hbCBUaGVyYXB5XCIsIFwiV2VsbG5lc3MgU3VwcG9ydFwiXSxcbiAgICAgIGFwcHJvYWNoOiBbXCJVbmRlcnN0YW5kIHN5bXB0b21zIGFuZCBoaXN0b3J5XCIsIFwiUmV2aWV3IGxpZmVzdHlsZSBhbmQgZW1vdGlvbmFsIGZhY3RvcnNcIiwgXCJSZWNvbW1lbmQgc3VwcG9ydGl2ZSBob21lb3BhdGhpYyBjYXJlXCJdLFxuICAgICAgYmVuZWZpdHM6IFtcIkluZGl2aWR1YWwgYXR0ZW50aW9uXCIsIFwiUG9zaXRpdmUgdHJlYXRtZW50IGFwcHJvYWNoXCIsIFwiTG9uZy10ZXJtIHdlbGxuZXNzIGZvY3VzXCIsIFwiR2VudGxlIGFuZCBuYXR1cmFsIGNhcmVcIl0sXG4gICAgICB3aGF0c2FwcE1lc3NhZ2U6IFwiSGVsbG8gRG9jdG9yLCBJIHdhbnQgdG8gYXNrIGFib3V0IFdvbWVuJ3MgJiBIb3Jtb25hbCBIZWFsdGggY29uc3VsdGF0aW9uLlwiLFxuICAgIH0sXG4gIH0sXG4gIHtcbiAgICBpZDogXCJhdXRvaW1tdW5lLXN1cHBvcnRcIixcbiAgICB0aXRsZTogXCJBdXRvaW1tdW5lIFN1cHBvcnRcIixcbiAgICBzaG9ydERlc2NyaXB0aW9uOiBcIlN1cHBvcnQgZm9yIGNocm9uaWMgYW5kIGF1dG9pbW11bmUgY29uZGl0aW9ucyBuYXR1cmFsbHkuXCIsXG4gICAgaW1hZ2U6IFwiL2Fzc2V0cy90cmVhdG1lbnQtYXV0b2ltbXVuZS1zdXBwb3J0LnBuZ1wiLFxuICAgIGljb246IFNoaWVsZFBsdXMsXG4gICAgYWNjZW50Q29sb3I6IFwiZ3JlZW5cIixcbiAgICBzZXJ2aWNlczogW1wiQXV0b2ltbXVuZSBEaXNlYXNlIFN1cHBvcnRcIiwgXCJDb25zdGl0dXRpb25hbCBUaGVyYXB5XCIsIFwiTG9uZy1UZXJtIFdlbGxuZXNzIFN1cHBvcnRcIl0sXG4gICAgbW9kYWw6IHtcbiAgICAgIHRpdGxlOiBcIkF1dG9pbW11bmUgU3VwcG9ydFwiLFxuICAgICAgc3VidGl0bGU6IFwiQ29uc3RpdHV0aW9uYWwgc3VwcG9ydCBmb3IgY2hyb25pYyB3ZWxsbmVzcyBjb25jZXJucy5cIixcbiAgICAgIGhlcm9JbWFnZTogXCIvYXNzZXRzL3RyZWF0bWVudC1hdXRvaW1tdW5lLXN1cHBvcnQucG5nXCIsXG4gICAgICBjb25kaXRpb25zOiBbXCJBdXRvaW1tdW5lIERpc2Vhc2UgU3VwcG9ydFwiLCBcIkNvbnN0aXR1dGlvbmFsIFRoZXJhcHlcIiwgXCJMb25nLVRlcm0gV2VsbG5lc3MgU3VwcG9ydFwiXSxcbiAgICAgIGFwcHJvYWNoOiBbXCJSZXZpZXcgaGVhbHRoIGhpc3RvcnlcIiwgXCJVbmRlcnN0YW5kIHRoZSB3aG9sZSBwZXJzb25cIiwgXCJTdXBwb3J0IHJlc2lsaWVuY2UgYW5kIGJhbGFuY2VcIl0sXG4gICAgICBiZW5lZml0czogW1wiUm9vdC1jYXVzZSBvcmllbnRhdGlvblwiLCBcIkxvbmctdGVybSBzdXBwb3J0XCIsIFwiV2hvbGUtcGVyc29uIGNhcmVcIiwgXCJFbmNvdXJhZ2luZyBmb2xsb3ctdXBcIl0sXG4gICAgICB3aGF0c2FwcE1lc3NhZ2U6IFwiSGVsbG8gRG9jdG9yLCBJIHdhbnQgdG8gYXNrIGFib3V0IEF1dG9pbW11bmUgU3VwcG9ydCBjb25zdWx0YXRpb24uXCIsXG4gICAgfSxcbiAgfSxcbiAge1xuICAgIGlkOiBcIm1lbnRhbC1lbW90aW9uYWwtd2VsbGJlaW5nXCIsXG4gICAgdGl0bGU6IFwiTWVudGFsICYgRW1vdGlvbmFsIFdlbGxiZWluZ1wiLFxuICAgIHNob3J0RGVzY3JpcHRpb246IFwiU3RyZXNzLCBhbnhpZXR5LCBkZXByZXNzaW9uLCBtb29kIGNoYW5nZXMgYW5kIGVtb3Rpb25hbCBiYWxhbmNlLlwiLFxuICAgIGltYWdlOiBcIi9hc3NldHMvdHJlYXRtZW50LW1lbnRhbC1lbW90aW9uYWwtd2VsbGJlaW5nLnBuZ1wiLFxuICAgIGljb246IEJyYWluLFxuICAgIGFjY2VudENvbG9yOiBcInB1cnBsZVwiLFxuICAgIHNlcnZpY2VzOiBbXCJNb29kIFN1cHBvcnRcIiwgXCJFbW90aW9uYWwgV2VsbGJlaW5nXCIsIFwiVGVlbmFnZSBFbW90aW9uYWwgSXNzdWVzXCIsIFwiUG9zaXRpdmUgVHJlYXRtZW50IEFwcHJvYWNoXCJdLFxuICAgIG1vZGFsOiB7XG4gICAgICB0aXRsZTogXCJNZW50YWwgJiBFbW90aW9uYWwgV2VsbGJlaW5nXCIsXG4gICAgICBzdWJ0aXRsZTogXCJTdXBwb3J0aXZlIGNhcmUgZm9yIGVtb3Rpb25hbCBiYWxhbmNlIGFuZCBjb25maWRlbmNlLlwiLFxuICAgICAgaGVyb0ltYWdlOiBcIi9hc3NldHMvdHJlYXRtZW50LW1lbnRhbC1lbW90aW9uYWwtd2VsbGJlaW5nLnBuZ1wiLFxuICAgICAgY29uZGl0aW9uczogW1wiTW9vZCBTdXBwb3J0XCIsIFwiRW1vdGlvbmFsIFdlbGxiZWluZ1wiLCBcIlRlZW5hZ2UgRW1vdGlvbmFsIElzc3Vlc1wiLCBcIlBvc2l0aXZlIFRyZWF0bWVudCBBcHByb2FjaFwiXSxcbiAgICAgIGFwcHJvYWNoOiBbXCJMaXN0ZW4gd2l0aCBjYXJlXCIsIFwiVW5kZXJzdGFuZCB0cmlnZ2VycyBhbmQgcGF0dGVybnNcIiwgXCJTdXBwb3J0IGVtb3Rpb25hbCB3ZWxsYmVpbmdcIl0sXG4gICAgICBiZW5lZml0czogW1wiQ29tcGFzc2lvbmF0ZSBjb25zdWx0YXRpb25cIiwgXCJQb3NpdGl2ZSBvdXRsb29rXCIsIFwiUGVyc29uYWxpemVkIHN1cHBvcnRcIiwgXCJMaWZlc3R5bGUtYXdhcmUgY2FyZVwiXSxcbiAgICAgIHdoYXRzYXBwTWVzc2FnZTogXCJIZWxsbyBEb2N0b3IsIEkgd2FudCB0byBhc2sgYWJvdXQgTWVudGFsICYgRW1vdGlvbmFsIFdlbGxiZWluZyBjb25zdWx0YXRpb24uXCIsXG4gICAgfSxcbiAgfSxcbiAge1xuICAgIGlkOiBcInNraW4taGVhbHRoXCIsXG4gICAgdGl0bGU6IFwiU2tpbiBIZWFsdGhcIixcbiAgICBzaG9ydERlc2NyaXB0aW9uOiBcIlBzb3JpYXNpcywgZWN6ZW1hLCBhY25lLCBhbGxlcmdpZXMgYW5kIG90aGVyIHNraW4gY29uY2VybnMuXCIsXG4gICAgaW1hZ2U6IFwiL2Fzc2V0cy90cmVhdG1lbnQtc2tpbi1oZWFsdGgucG5nXCIsXG4gICAgaWNvbjogU3BhcmtsZXMsXG4gICAgYWNjZW50Q29sb3I6IFwiZ3JlZW5cIixcbiAgICBzZXJ2aWNlczogW1wiUHNvcmlhc2lzXCIsIFwiU2tpbiBQcm9ibGVtc1wiLCBcIk5vbi1IZWFsaW5nIFVsY2Vyc1wiXSxcbiAgICBtb2RhbDoge1xuICAgICAgdGl0bGU6IFwiU2tpbiBIZWFsdGhcIixcbiAgICAgIHN1YnRpdGxlOiBcIkNhcmUgZm9yIHJlY3VycmluZyBza2luIGNvbmNlcm5zIGFuZCBsb25nLXRlcm0gY29tZm9ydC5cIixcbiAgICAgIGhlcm9JbWFnZTogXCIvYXNzZXRzL3RyZWF0bWVudC1za2luLWhlYWx0aC5wbmdcIixcbiAgICAgIGNvbmRpdGlvbnM6IFtcIlBzb3JpYXNpc1wiLCBcIlNraW4gUHJvYmxlbXNcIiwgXCJOb24tSGVhbGluZyBVbGNlcnNcIl0sXG4gICAgICBhcHByb2FjaDogW1wiUmV2aWV3IHZpc2libGUgc3ltcHRvbXNcIiwgXCJVbmRlcnN0YW5kIGRpZXQsIHN0cmVzcyBhbmQgcm91dGluZXNcIiwgXCJTdXBwb3J0IGhlYWx0aGllciBza2luIG92ZXIgdGltZVwiXSxcbiAgICAgIGJlbmVmaXRzOiBbXCJGb2N1c2VkIHNraW4gc3VwcG9ydFwiLCBcIkNvbnN0aXR1dGlvbmFsIGNhcmVcIiwgXCJHZW50bGUgYXBwcm9hY2hcIiwgXCJMb25nLXRlcm0gd2VsbG5lc3MgZm9jdXNcIl0sXG4gICAgICB3aGF0c2FwcE1lc3NhZ2U6IFwiSGVsbG8gRG9jdG9yLCBJIHdhbnQgdG8gYXNrIGFib3V0IFNraW4gSGVhbHRoIGNvbnN1bHRhdGlvbi5cIixcbiAgICB9LFxuICB9LFxuICB7XG4gICAgaWQ6IFwiZGlhYmV0ZXMtbmV1cm9wYXRoeVwiLFxuICAgIHRpdGxlOiBcIkRpYWJldGVzICYgTmV1cm9wYXRoeSBTdXBwb3J0XCIsXG4gICAgc2hvcnREZXNjcmlwdGlvbjogXCJEaWFiZXRlcyBtYW5hZ2VtZW50LCBuZXVyb3BhdGh5IGFuZCBjb21wbGljYXRpb24gc3VwcG9ydC5cIixcbiAgICBpbWFnZTogXCIvYXNzZXRzL3RyZWF0bWVudC1kaWFiZXRlcy1uZXVyb3BhdGh5LmpwZ1wiLFxuICAgIGljb246IFdhdmVzLFxuICAgIGFjY2VudENvbG9yOiBcInB1cnBsZVwiLFxuICAgIHNlcnZpY2VzOiBbXCJEaWFiZXRpYyBOZXVyb3BhdGh5XCIsIFwiRGlhYmV0aWMgQ29tcGxpY2F0aW9uc1wiLCBcIk5vbi1IZWFsaW5nIFVsY2Vyc1wiXSxcbiAgICBtb2RhbDoge1xuICAgICAgdGl0bGU6IFwiRGlhYmV0ZXMgJiBOZXVyb3BhdGh5IFN1cHBvcnRcIixcbiAgICAgIHN1YnRpdGxlOiBcIlN1cHBvcnQgZm9yIGRpYWJldGljIGNvbXBsaWNhdGlvbnMgYW5kIG5lcnZlLXJlbGF0ZWQgY29uY2VybnMuXCIsXG4gICAgICBoZXJvSW1hZ2U6IFwiL2Fzc2V0cy90cmVhdG1lbnQtZGlhYmV0ZXMtbmV1cm9wYXRoeS5qcGdcIixcbiAgICAgIGNvbmRpdGlvbnM6IFtcIkRpYWJldGljIE5ldXJvcGF0aHlcIiwgXCJEaWFiZXRpYyBDb21wbGljYXRpb25zXCIsIFwiTm9uLUhlYWxpbmcgVWxjZXJzXCJdLFxuICAgICAgYXBwcm9hY2g6IFtcIlVuZGVyc3RhbmQgbWVkaWNhbCBoaXN0b3J5XCIsIFwiUmV2aWV3IHN5bXB0b21zIGFuZCBjb21wbGljYXRpb25zXCIsIFwiU3VwcG9ydCBvbmdvaW5nIGNhcmVcIl0sXG4gICAgICBiZW5lZml0czogW1wiUGF0aWVudC1mb2N1c2VkIHN1cHBvcnRcIiwgXCJMb25nLXRlcm0gbW9uaXRvcmluZ1wiLCBcIkdlbnRsZSBjYXJlXCIsIFwiV2VsbG5lc3MgZW5jb3VyYWdlbWVudFwiXSxcbiAgICAgIHdoYXRzYXBwTWVzc2FnZTogXCJIZWxsbyBEb2N0b3IsIEkgd2FudCB0byBhc2sgYWJvdXQgRGlhYmV0ZXMgJiBOZXVyb3BhdGh5IFN1cHBvcnQgY29uc3VsdGF0aW9uLlwiLFxuICAgIH0sXG4gIH0sXG5dO1xuXG5leHBvcnQgY29uc3QgYXBwcm9hY2hTdGVwcyA9IFtcbiAgeyB0aXRsZTogXCJMaXN0ZW5cIiwgdGV4dDogXCJXZSBsaXN0ZW4gY2FyZWZ1bGx5IHRvIHVuZGVyc3RhbmQgeW91ciBzeW1wdG9tcywgY29uY2VybnMsIGxpZmVzdHlsZSBhbmQgbWVkaWNhbCBoaXN0b3J5LlwiLCBpY29uOiBMZWFmIH0sXG4gIHsgdGl0bGU6IFwiVW5kZXJzdGFuZFwiLCB0ZXh0OiBcIldlIGxvb2sgYmV5b25kIHN5bXB0b21zIHRvIHVuZGVyc3RhbmQgdGhlIHdob2xlIHBlcnNvbiAtIHBoeXNpY2FsLCBlbW90aW9uYWwgYW5kIGxpZmVzdHlsZSBmYWN0b3JzLlwiLCBpY29uOiBDaXJjbGVVc2VyUm91bmQgfSxcbiAgeyB0aXRsZTogXCJTdXBwb3J0XCIsIHRleHQ6IFwiV2Ugc3VwcG9ydCBsb25nLXRlcm0gd2VsbGJlaW5nIGJ5IHN0cmVuZ3RoZW5pbmcgaGVhbHRoIG5hdHVyYWxseSBhbmQgaW5zcGlyaW5nIGNvbmZpZGVuY2UuXCIsIGljb246IEhlYXJ0SGFuZHNoYWtlIH0sXG5dO1xuXG5leHBvcnQgY29uc3QgY2xpbmljQmVuZWZpdHMgPSBbXG4gIHsgdGl0bGU6IFwiUG9zaXRpdmUgVHJlYXRtZW50IEFwcHJvYWNoXCIsIHRleHQ6IFwiRXZlcnkgcGF0aWVudCBkZXNlcnZlcyBlbmNvdXJhZ2VtZW50IGFuZCBhIHBvc2l0aXZlIG91dGxvb2sgdG93YXJkcyBiZXR0ZXIgaGVhbHRoLlwiLCBpY29uOiBIZWFydEhhbmRzaGFrZSB9LFxuICB7IHRpdGxlOiBcIkluZGl2aWR1YWwgQXR0ZW50aW9uXCIsIHRleHQ6IFwiRXZlcnkgY29uc3VsdGF0aW9uIGJlZ2lucyB3aXRoIGxpc3RlbmluZyBhbmQgdW5kZXJzdGFuZGluZyB5b3VyIHVuaXF1ZSBjb25jZXJucy5cIiwgaWNvbjogQ2lyY2xlVXNlclJvdW5kIH0sXG4gIHsgdGl0bGU6IFwiT25saW5lICYgSW4tQ2xpbmljIENvbnN1bHRhdGlvbnNcIiwgdGV4dDogXCJGbGV4aWJsZSBhbmQgY29udmVuaWVudCBhY2Nlc3MgdG8gY2FyZSB3aGVyZXZlciB5b3UgYXJlLlwiLCBpY29uOiBNb25pdG9yQ2hlY2sgfSxcbiAgeyB0aXRsZTogXCJGb2N1cyBvbiBMb25nLVRlcm0gV2VsbGJlaW5nXCIsIHRleHQ6IFwiU3VwcG9ydGluZyBvdmVyYWxsIGhlYWx0aCwgcmVzaWxpZW5jZSBhbmQgY29uZmlkZW5jZSBmb3IgYSBiZXR0ZXIgdG9tb3Jyb3cuXCIsIGljb246IEZsb3dlcjIgfSxcbl07XG5cbmV4cG9ydCBjb25zdCB0ZXN0aW1vbmlhbHMgPSB7XG4gIHN0YXR1czogXCJUQkRcIixcbiAgZW1wdHlNZXNzYWdlOiBcIlRlc3RpbW9uaWFscyBDb21pbmcgU29vblwiLFxufTtcblxuZXhwb3J0IGNvbnN0IGNvbnRhY3RDYXJkcyA9IFtcbiAgeyB0aXRsZTogXCJWaXNpdCBPdXIgQ2xpbmljXCIsIHRleHQ6IGAke3NpdGVTZXR0aW5ncy5hZGRyZXNzfSwgJHtzaXRlU2V0dGluZ3MuY2l0eX1gLCBpY29uOiBNYXBQaW4gfSxcbiAgeyB0aXRsZTogXCJDb25zdWx0YXRpb24gSG91cnNcIiwgdGV4dDogYCR7c2l0ZVNldHRpbmdzLnRpbWluZ3MubW9ybmluZ31cXG4ke3NpdGVTZXR0aW5ncy50aW1pbmdzLmV2ZW5pbmd9YCwgaWNvbjogQ2xvY2sgfSxcbiAgeyB0aXRsZTogXCJHZXQgaW4gVG91Y2hcIiwgdGV4dDogXCJDb250YWN0IEluZm9ybWF0aW9uIENvbWluZyBTb29uXCIsIGljb246IFBob25lIH0sXG4gIHsgdGl0bGU6IFwiQ29uc3VsdGF0aW9uIE9wdGlvbnNcIiwgdGV4dDogXCJJbi1DbGluaWMgQ29uc3VsdGF0aW9uXFxuT25saW5lIENvbnN1bHRhdGlvblwiLCBpY29uOiBTdGV0aG9zY29wZSB9LFxuXTtcbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQSxFQUNFO0FBQUEsRUFDQTtBQUFBLEVBQ0E7QUFBQSxFQUNBO0FBQUEsRUFDQTtBQUFBLEVBQ0E7QUFBQSxFQUNBO0FBQUEsRUFFQTtBQUFBLEVBQ0E7QUFBQSxFQUNBO0FBQUEsRUFDQTtBQUFBLEVBQ0E7QUFBQSxFQUNBO0FBQUEsRUFDQTtBQUFBLEVBQ0E7QUFBQSxFQUNBO0FBQUEsT0FDSztBQXNCQSxhQUFNLFNBQVM7QUFBQSxFQUNwQixNQUFNO0FBQUEsRUFDTixhQUFhO0FBQUEsRUFDYixZQUFZO0FBQUEsRUFDWixRQUFRO0FBQ1Y7QUFFTyxhQUFNLGVBQWU7QUFBQSxFQUMxQixjQUFjO0FBQUEsRUFDZCxTQUFTO0FBQUEsRUFDVCxrQkFBa0I7QUFBQSxFQUNsQixhQUFhO0FBQUEsRUFDYixnQkFBZ0I7QUFBQSxFQUNoQixPQUFPO0FBQUEsRUFDUCxTQUFTO0FBQUEsRUFDVCxNQUFNO0FBQUEsRUFDTixlQUFlO0FBQUEsRUFDZixVQUFVO0FBQUEsRUFDVixTQUFTO0FBQUEsSUFDUCxTQUFTO0FBQUEsSUFDVCxTQUFTO0FBQUEsRUFDWDtBQUNGO0FBRU8sYUFBTSxhQUFhO0FBQUEsRUFDeEIsRUFBRSxJQUFJLFFBQVEsT0FBTyxRQUFRLFFBQVEsT0FBTztBQUFBLEVBQzVDLEVBQUUsSUFBSSxVQUFVLE9BQU8sZ0JBQWdCLFFBQVEsY0FBYztBQUFBLEVBQzdELEVBQUUsSUFBSSxjQUFjLE9BQU8sY0FBYyxRQUFRLGFBQWE7QUFBQSxFQUM5RCxFQUFFLElBQUksWUFBWSxPQUFPLGdCQUFnQixRQUFRLFdBQVc7QUFBQSxFQUM1RCxFQUFFLElBQUksV0FBVyxPQUFPLFdBQVcsUUFBUSxVQUFVO0FBQUEsRUFDckQsRUFBRSxJQUFJLFdBQVcsT0FBTyxXQUFXLFFBQVEsVUFBVTtBQUN2RDtBQUVPLGFBQU0sU0FBUztBQUFBLEVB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

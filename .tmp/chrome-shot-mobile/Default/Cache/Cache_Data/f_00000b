@@ -1,0 +1,195 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Header.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=1e522c67"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+var _s = $RefreshSig$();
+import { Menu, X } from "/node_modules/.vite/deps/lucide-react.js?v=1e522c67";
+import __vite__cjsImport2_react from "/node_modules/.vite/deps/react.js?v=1e522c67"; const useState = __vite__cjsImport2_react["useState"];
+import { Link, useLocation, useNavigate } from "/node_modules/.vite/deps/react-router-dom.js?v=1e522c67";
+import { assets, navigation } from "/src/data/siteData.ts";
+import { scrollToSection } from "/src/utils/actions.ts";
+export function Header({ simple = false }) {
+  _s();
+  const [open, setOpen] = useState(false);
+  const [activeItem, setActiveItem] = useState("home");
+  const navigate = useNavigate();
+  const location = useLocation();
+  const handleNav = (id, target) => {
+    setOpen(false);
+    setActiveItem(id);
+    if (location.pathname !== "/") {
+      navigate("/");
+      window.setTimeout(() => scrollToSection(target), 80);
+      return;
+    }
+    scrollToSection(target);
+  };
+  return /* @__PURE__ */ jsxDEV("header", { className: "top-0 z-40 border-b border-purple-primary/10 bg-cream/90 backdrop-blur-xl md:sticky", children: [
+    /* @__PURE__ */ jsxDEV("div", { className: "content-container flex h-[72px] items-center justify-between md:h-[80px]", children: [
+      /* @__PURE__ */ jsxDEV(Link, { to: "/", className: "flex items-center gap-2", "aria-label": "Sri Genetic Homeopathy home", children: [
+        /* @__PURE__ */ jsxDEV("img", { src: assets.logo, alt: "Sri Genetic Homeopathy logo", className: "h-14 w-[82px] object-contain md:h-[68px] md:w-[104px]" }, void 0, false, {
+          fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+          lineNumber: 32,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV("span", { className: "brand-wordmark leading-tight", children: [
+          /* @__PURE__ */ jsxDEV("span", { className: "block text-2xl font-bold text-purple-primary md:text-[31px]", children: "Sri Genetic" }, void 0, false, {
+            fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+            lineNumber: 34,
+            columnNumber: 13
+          }, this),
+          /* @__PURE__ */ jsxDEV("span", { className: "block text-xl font-semibold text-green-natural md:text-[25px]", children: "Homeopathy" }, void 0, false, {
+            fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+            lineNumber: 35,
+            columnNumber: 13
+          }, this)
+        ] }, void 0, true, {
+          fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+          lineNumber: 33,
+          columnNumber: 11
+        }, this)
+      ] }, void 0, true, {
+        fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+        lineNumber: 31,
+        columnNumber: 9
+      }, this),
+      !simple && /* @__PURE__ */ jsxDEV("nav", { "aria-label": "Primary navigation", className: "hidden items-center gap-1 xl:flex", children: navigation.map(
+        (item) => /* @__PURE__ */ jsxDEV(
+          "button",
+          {
+            type: "button",
+            onClick: () => handleNav(item.id, item.target),
+            "aria-current": activeItem === item.id ? "page" : void 0,
+            className: `nav-link ${activeItem === item.id ? "nav-link-active" : ""}`,
+            children: item.label
+          },
+          item.id,
+          false,
+          {
+            fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+            lineNumber: 42,
+            columnNumber: 11
+          },
+          this
+        )
+      ) }, void 0, false, {
+        fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+        lineNumber: 40,
+        columnNumber: 9
+      }, this),
+      !simple && /* @__PURE__ */ jsxDEV(
+        "button",
+        {
+          type: "button",
+          className: "inline-flex h-11 w-11 items-center justify-center text-purple-primary xl:hidden",
+          "aria-label": open ? "Close menu" : "Open menu",
+          "aria-expanded": open,
+          onClick: () => setOpen((value) => !value),
+          children: open ? /* @__PURE__ */ jsxDEV(X, { size: 30 }, void 0, false, {
+            fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+            lineNumber: 63,
+            columnNumber: 21
+          }, this) : /* @__PURE__ */ jsxDEV(Menu, { size: 34 }, void 0, false, {
+            fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+            lineNumber: 63,
+            columnNumber: 39
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+          lineNumber: 56,
+          columnNumber: 9
+        },
+        this
+      )
+    ] }, void 0, true, {
+      fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+      lineNumber: 30,
+      columnNumber: 7
+    }, this),
+    open && !simple && /* @__PURE__ */ jsxDEV("div", { className: "fixed inset-0 top-[72px] z-50 bg-purple-dark/25 xl:hidden", onClick: () => setOpen(false), children: /* @__PURE__ */ jsxDEV(
+      "nav",
+      {
+        "aria-label": "Mobile navigation",
+        className: "ml-auto h-[calc(100vh-72px)] w-[85vw] max-w-[340px] border-l border-borderLight bg-cream p-5 shadow-modal",
+        onClick: (event) => event.stopPropagation(),
+        children: [
+          /* @__PURE__ */ jsxDEV("img", { src: assets.logo, alt: "", className: "h-16 w-24 object-contain" }, void 0, false, {
+            fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+            lineNumber: 75,
+            columnNumber: 13
+          }, this),
+          /* @__PURE__ */ jsxDEV("div", { className: "mt-5 grid gap-2", children: navigation.map(
+            (item) => /* @__PURE__ */ jsxDEV(
+              "button",
+              {
+                type: "button",
+                onClick: () => handleNav(item.id, item.target),
+                className: "rounded-xl px-4 py-3 text-left font-semibold text-purple-primary hover:bg-lavender focus:outline-none focus:ring-2 focus:ring-purple-primary",
+                children: item.label
+              },
+              item.id,
+              false,
+              {
+                fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+                lineNumber: 78,
+                columnNumber: 13
+              },
+              this
+            )
+          ) }, void 0, false, {
+            fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+            lineNumber: 76,
+            columnNumber: 13
+          }, this)
+        ]
+      },
+      void 0,
+      true,
+      {
+        fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+        lineNumber: 70,
+        columnNumber: 11
+      },
+      this
+    ) }, void 0, false, {
+      fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+      lineNumber: 69,
+      columnNumber: 7
+    }, this)
+  ] }, void 0, true, {
+    fileName: "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx",
+    lineNumber: 29,
+    columnNumber: 5
+  }, this);
+}
+_s(Header, "Tp10s7BsT2ORQa+0i2dt/rVRwFk=", false, function() {
+  return [useNavigate, useLocation];
+});
+_c = Header;
+var _c;
+$RefreshReg$(_c, "Header");
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+function $RefreshReg$(type, id) {
+  return RefreshRuntime.register(type, "C:/Users/santu/Desktop/homeopathy/homeopathy/src/components/Header.tsx " + id);
+}
+function $RefreshSig$() {
+  return RefreshRuntime.createSignatureFunctionForTransform();
+}
+
+//# sourceMappingURL=data:application/json;base64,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UUFBUSxLQUFLLEdBQ3JHO0FBQUEsTUFBQztBQUFBO0FBQUEsUUFDQyxjQUFXO0FBQUEsUUFDWCxXQUFVO0FBQUEsUUFDVixTQUFTLENBQUNpQixVQUFVQSxNQUFNQyxnQkFBZ0I7QUFBQSxRQUUxQztBQUFBLGlDQUFDLFNBQUksS0FBS3pCLE9BQU9rQixNQUFNLEtBQUksSUFBRyxXQUFVLDhCQUF4QztBQUFBO0FBQUE7QUFBQTtBQUFBLGlCQUFrRTtBQUFBLFVBQ2xFLHVCQUFDLFNBQUksV0FBVSxtQkFDWmpCLHFCQUFXa0I7QUFBQUEsWUFBSSxDQUFDQyxTQUNmO0FBQUEsY0FBQztBQUFBO0FBQUEsZ0JBRUMsTUFBSztBQUFBLGdCQUNMLFNBQVMsTUFBTVIsVUFBVVEsS0FBS1AsSUFBSU8sS0FBS04sTUFBTTtBQUFBLGdCQUM3QyxXQUFVO0FBQUEsZ0JBRVRNLGVBQUtFO0FBQUFBO0FBQUFBLGNBTERGLEtBQUtQO0FBQUFBLGNBRFo7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQSxZQU9BO0FBQUEsVUFDRCxLQVZIO0FBQUE7QUFBQTtBQUFBO0FBQUEsaUJBV0E7QUFBQTtBQUFBO0FBQUEsTUFqQkY7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBLElBa0JBLEtBbkJGO0FBQUE7QUFBQTtBQUFBO0FBQUEsV0FvQkE7QUFBQSxPQTVESjtBQUFBO0FBQUE7QUFBQTtBQUFBLFNBOERBO0FBRUo7QUFBQ1IsR0FsRmVGLFFBQU07QUFBQSxVQUdISixhQUNBRCxXQUFXO0FBQUE7QUFBQSxLQUpkSztBQUFNLElBQUF1QjtBQUFBLGFBQUFBLElBQUEiLCJuYW1lcyI6WyJNZW51IiwiWCIsInVzZVN0YXRlIiwiTGluayIsInVzZUxvY2F0aW9uIiwidXNlTmF2aWdhdGUiLCJhc3NldHMiLCJuYXZpZ2F0aW9uIiwic2Nyb2xsVG9TZWN0aW9uIiwiSGVhZGVyIiwic2ltcGxlIiwiX3MiLCJvcGVuIiwic2V0T3BlbiIsImFjdGl2ZUl0ZW0iLCJzZXRBY3RpdmVJdGVtIiwibmF2aWdhdGUiLCJsb2NhdGlvbiIsImhhbmRsZU5hdiIsImlkIiwidGFyZ2V0IiwicGF0aG5hbWUiLCJ3aW5kb3ciLCJzZXRUaW1lb3V0IiwibG9nbyIsIm1hcCIsIml0ZW0iLCJ1bmRlZmluZWQiLCJsYWJlbCIsInZhbHVlIiwiZXZlbnQiLCJzdG9wUHJvcGFnYXRpb24iLCJfYyJdLCJpZ25vcmVMaXN0IjpbXSwic291cmNlcyI6WyJIZWFkZXIudHN4Il0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7IE1lbnUsIFggfSBmcm9tIFwibHVjaWRlLXJlYWN0XCI7XG5pbXBvcnQgeyB1c2VTdGF0ZSB9IGZyb20gXCJyZWFjdFwiO1xuaW1wb3J0IHsgTGluaywgdXNlTG9jYXRpb24sIHVzZU5hdmlnYXRlIH0gZnJvbSBcInJlYWN0LXJvdXRlci1kb21cIjtcbmltcG9ydCB7IGFzc2V0cywgbmF2aWdhdGlvbiB9IGZyb20gXCIuLi9kYXRhL3NpdGVEYXRhXCI7XG5pbXBvcnQgeyBzY3JvbGxUb1NlY3Rpb24gfSBmcm9tIFwiLi4vdXRpbHMvYWN0aW9uc1wiO1xuXG50eXBlIEhlYWRlclByb3BzID0ge1xuICBzaW1wbGU/OiBib29sZWFuO1xufTtcblxuZXhwb3J0IGZ1bmN0aW9uIEhlYWRlcih7IHNpbXBsZSA9IGZhbHNlIH06IEhlYWRlclByb3BzKSB7XG4gIGNvbnN0IFtvcGVuLCBzZXRPcGVuXSA9IHVzZVN0YXRlKGZhbHNlKTtcbiAgY29uc3QgW2FjdGl2ZUl0ZW0sIHNldEFjdGl2ZUl0ZW1dID0gdXNlU3RhdGUoXCJob21lXCIpO1xuICBjb25zdCBuYXZpZ2F0ZSA9IHVzZU5hdmlnYXRlKCk7XG4gIGNvbnN0IGxvY2F0aW9uID0gdXNlTG9jYXRpb24oKTtcblxuICBjb25zdCBoYW5kbGVOYXYgPSAoaWQ6IHN0cmluZywgdGFyZ2V0OiBzdHJpbmcpID0+IHtcbiAgICBzZXRPcGVuKGZhbHNlKTtcbiAgICBzZXRBY3RpdmVJdGVtKGlkKTtcbiAgICBpZiAobG9jYXRpb24ucGF0aG5hbWUgIT09IFwiL1wiKSB7XG4gICAgICBuYXZpZ2F0ZShcIi9cIik7XG4gICAgICB3aW5kb3cuc2V0VGltZW91dCgoKSA9PiBzY3JvbGxUb1NlY3Rpb24odGFyZ2V0KSwgODApO1xuICAgICAgcmV0dXJuO1xuICAgIH1cbiAgICBzY3JvbGxUb1NlY3Rpb24odGFyZ2V0KTtcbiAgfTtcblxuICByZXR1cm4gKFxuICAgIDxoZWFkZXIgY2xhc3NOYW1lPVwidG9wLTAgei00MCBib3JkZXItYiBib3JkZXItcHVycGxlLXByaW1hcnkvMTAgYmctY3JlYW0vOTAgYmFja2Ryb3AtYmx1ci14bCBtZDpzdGlja3lcIj5cbiAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY29udGVudC1jb250YWluZXIgZmxleCBoLVs3MnB4XSBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIG1kOmgtWzgwcHhdXCI+XG4gICAgICAgIDxMaW5rIHRvPVwiL1wiIGNsYXNzTmFtZT1cImZsZXggaXRlbXMtY2VudGVyIGdhcC0yXCIgYXJpYS1sYWJlbD1cIlNyaSBHZW5ldGljIEhvbWVvcGF0aHkgaG9tZVwiPlxuICAgICAgICAgIDxpbWcgc3JjPXthc3NldHMubG9nb30gYWx0PVwiU3JpIEdlbmV0aWMgSG9tZW9wYXRoeSBsb2dvXCIgY2xhc3NOYW1lPVwiaC0xNCB3LVs4MnB4XSBvYmplY3QtY29udGFpbiBtZDpoLVs2OHB4XSBtZDp3LVsxMDRweF1cIiAvPlxuICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT1cImJyYW5kLXdvcmRtYXJrIGxlYWRpbmctdGlnaHRcIj5cbiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT1cImJsb2NrIHRleHQtMnhsIGZvbnQtYm9sZCB0ZXh0LXB1cnBsZS1wcmltYXJ5IG1kOnRleHQtWzMxcHhdXCI+U3JpIEdlbmV0aWM8L3NwYW4+XG4gICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJibG9jayB0ZXh0LXhsIGZvbnQtc2VtaWJvbGQgdGV4dC1ncmVlbi1uYXR1cmFsIG1kOnRleHQtWzI1cHhdXCI+SG9tZW9wYXRoeTwvc3Bhbj5cbiAgICAgICAgICA8L3NwYW4+XG4gICAgICAgIDwvTGluaz5cblxuICAgICAgICB7IXNpbXBsZSAmJiAoXG4gICAgICAgICAgPG5hdiBhcmlhLWxhYmVsPVwiUHJpbWFyeSBuYXZpZ2F0aW9uXCIgY2xhc3NOYW1lPVwiaGlkZGVuIGl0ZW1zLWNlbnRlciBnYXAtMSB4bDpmbGV4XCI+XG4gICAgICAgICAgICB7bmF2aWdhdGlvbi5tYXAoKGl0ZW0pID0+IChcbiAgICAgICAgICAgICAgPGJ1dHRvblxuICAgICAgICAgICAgICAgIGtleT17aXRlbS5pZH1cbiAgICAgICAgICAgICAgICB0eXBlPVwiYnV0dG9uXCJcbiAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBoYW5kbGVOYXYoaXRlbS5pZCwgaXRlbS50YXJnZXQpfVxuICAgICAgICAgICAgICAgIGFyaWEtY3VycmVudD17YWN0aXZlSXRlbSA9PT0gaXRlbS5pZCA/IFwicGFnZVwiIDogdW5kZWZpbmVkfVxuICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17YG5hdi1saW5rICR7YWN0aXZlSXRlbSA9PT0gaXRlbS5pZCA/IFwibmF2LWxpbmstYWN0aXZlXCIgOiBcIlwifWB9XG4gICAgICAgICAgICAgID5cbiAgICAgICAgICAgICAgICB7aXRlbS5sYWJlbH1cbiAgICAgICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICAgICApKX1cbiAgICAgICAgICA8L25hdj5cbiAgICAgICAgKX1cblxuICAgICAgICB7IXNpbXBsZSAmJiAoXG4gICAgICAgICAgPGJ1dHRvblxuICAgICAgICAgICAgdHlwZT1cImJ1dHRvblwiXG4gICAgICAgICAgICBjbGFzc05hbWU9XCJpbmxpbmUtZmxleCBoLTExIHctMTEgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHRleHQtcHVycGxlLXByaW1hcnkgeGw6aGlkZGVuXCJcbiAgICAgICAgICAgIGFyaWEtbGFiZWw9e29wZW4gPyBcIkNsb3NlIG1lbnVcIiA6IFwiT3BlbiBtZW51XCJ9XG4gICAgICAgICAgICBhcmlhLWV4cGFuZGVkPXtvcGVufVxuICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0T3BlbigodmFsdWUpID0+ICF2YWx1ZSl9XG4gICAgICAgICAgPlxuICAgICAgICAgICAge29wZW4gPyA8WCBzaXplPXszMH0gLz4gOiA8TWVudSBzaXplPXszNH0gLz59XG4gICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICl9XG4gICAgICA8L2Rpdj5cblxuICAgICAge29wZW4gJiYgIXNpbXBsZSAmJiAoXG4gICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZml4ZWQgaW5zZXQtMCB0b3AtWzcycHhdIHotNTAgYmctcHVycGxlLWRhcmsvMjUgeGw6aGlkZGVuXCIgb25DbGljaz17KCkgPT4gc2V0T3BlbihmYWxzZSl9PlxuICAgICAgICAgIDxuYXZcbiAgICAgICAgICAgIGFyaWEtbGFiZWw9XCJNb2JpbGUgbmF2aWdhdGlvblwiXG4gICAgICAgICAgICBjbGFzc05hbWU9XCJtbC1hdXRvIGgtW2NhbGMoMTAwdmgtNzJweCldIHctWzg1dnddIG1heC13LVszNDBweF0gYm9yZGVyLWwgYm9yZGVyLWJvcmRlckxpZ2h0IGJnLWNyZWFtIHAtNSBzaGFkb3ctbW9kYWxcIlxuICAgICAgICAgICAgb25DbGljaz17KGV2ZW50KSA9PiBldmVudC5zdG9wUHJvcGFnYXRpb24oKX1cbiAgICAgICAgICA+XG4gICAgICAgICAgICA8aW1nIHNyYz17YXNzZXRzLmxvZ299IGFsdD1cIlwiIGNsYXNzTmFtZT1cImgtMTYgdy0yNCBvYmplY3QtY29udGFpblwiIC8+XG4gICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cIm10LTUgZ3JpZCBnYXAtMlwiPlxuICAgICAgICAgICAgICB7bmF2aWdhdGlvbi5tYXAoKGl0ZW0pID0+IChcbiAgICAgICAgICAgICAgICA8YnV0dG9uXG4gICAgICAgICAgICAgICAgICBrZXk9e2l0ZW0uaWR9XG4gICAgICAgICAgICAgICAgICB0eXBlPVwiYnV0dG9uXCJcbiAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IGhhbmRsZU5hdihpdGVtLmlkLCBpdGVtLnRhcmdldCl9XG4gICAgICAgICAgICAgICAgICBjbGFzc05hbWU9XCJyb3VuZGVkLXhsIHB4LTQgcHktMyB0ZXh0LWxlZnQgZm9udC1zZW1pYm9sZCB0ZXh0LXB1cnBsZS1wcmltYXJ5IGhvdmVyOmJnLWxhdmVuZGVyIGZvY3VzOm91dGxpbmUtbm9uZSBmb2N1czpyaW5nLTIgZm9jdXM6cmluZy1wdXJwbGUtcHJpbWFyeVwiXG4gICAgICAgICAgICAgICAgPlxuICAgICAgICAgICAgICAgICAge2l0ZW0ubGFiZWx9XG4gICAgICAgICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICAgICAgICkpfVxuICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgPC9uYXY+XG4gICAgICAgIDwvZGl2PlxuICAgICAgKX1cbiAgICA8L2hlYWRlcj5cbiAgKTtcbn1cbiJdLCJmaWxlIjoiQzovVXNlcnMvc2FudHUvRGVza3RvcC9ob21lb3BhdGh5L2hvbWVvcGF0aHkvc3JjL2NvbXBvbmVudHMvSGVhZGVyLnRzeCJ9
